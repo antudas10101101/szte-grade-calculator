@@ -186,3 +186,20 @@ test('local storage restores separate term marks and protects unreadable or inac
   assert.ok(loadBook().error)
   assert.equal(storage.setItem.mock.callCount(), 0)
 })
+
+test('credit-only passes earn credits without changing graded averages', () => {
+  const book = emptyBook('BSc')
+  const s = book.semesters[0]
+  const pass = course(2, null, { creditOnly: true, expected: true })
+  s.courses = [pass]
+  assert.equal(results([s], false).completed, 0)
+  assert.equal(results([s], true).completed, 2)
+  assert.equal(results([s], true).gpa, null)
+  pass.expected = false
+  s.courses.push(course(3, 5))
+  assert.ok(validBook(JSON.parse(JSON.stringify(book))))
+  const r = results(book.semesters, false)
+  assert.deepEqual([r.completed, r.gpa, r.academic, r.points, r.corrected], [5, 5, 5, 15, 0.5])
+  pass.grade = 3
+  assert.equal(validBook(book), false)
+})

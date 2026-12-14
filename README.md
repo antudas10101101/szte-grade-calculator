@@ -22,12 +22,12 @@ Grades are never sent to GitHub or a server. Local storage can be lost when you 
 
 ## How the numbers work
 
-Passing grades are 2–5. Weighted points are the sum of credits multiplied by the passing grade for each completed course. Failed, ungraded and excluded expected grades contribute no completed credits or points. Their registrations remain part of the credit completion denominator. A zero-credit course has no weight. For a retake in the same semester, update the existing row. Omit recognised prior-learning credits from semester averages.
+Select **Pass (credits only)** for completion without a numerical mark. These credits count toward credit completion and are excluded from both sides of the GPA and diploma averages. Passing numerical grades are 2–5. Weighted points are the sum of credits multiplied by the passing grade for each completed course. Failed, ungraded and excluded expected grades contribute no completed credits or points. Their registrations remain part of the credit completion denominator. A zero-credit course has no weight. For a retake in the same semester, update the existing row. Omit recognised prior-learning credits from semester averages.
 
 | Indicator | Calculation |
 | --- | --- |
-| GPA | Semester points ÷ completed semester credits |
-| CGPA | Total points ÷ total completed credits |
+| GPA | Semester points ÷ graded completed semester credits |
+| CGPA | Total points ÷ total graded completed credits |
 | Credit index | Semester points ÷ 30 |
 | Corrected credit index | Credit index × completed credits ÷ registered credits |
 | Cumulative corrected index | Total points ÷ (30 × semesters with courses) × overall credit completion |

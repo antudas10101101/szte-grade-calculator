@@ -23,8 +23,8 @@ export function SemesterView({ book, semester, toggle, edit, add, choose, saveCo
   const { courses } = semester
   const s = results([semester], book.includeExpected)
   const total = results(book.semesters, book.includeExpected)
-  const expected = courses.filter(c => c.expected && c.grade != null).length
-  const confirmed = courses.filter(c => !c.expected && c.grade != null).length
+  const expected = courses.filter(c => c.expected && (c.grade != null || c.creditOnly)).length
+  const confirmed = courses.filter(c => !c.expected && (c.grade != null || c.creditOnly)).length
   return <>
     <Metrics items={[
       { label: 'Semester GPA', value: display(s.gpa), suffix: '/ 5.00', icon: GraduationCap, color: 'mint',
@@ -50,8 +50,8 @@ export function SemesterView({ book, semester, toggle, edit, add, choose, saveCo
             <td><button className="credits" aria-label={'Edit credits for ' + c.name} onClick={() => edit(c)}>
               {c.credits}<span className="mobile"> credits</span>
             </button></td>
-            <td><GradeSelect name={c.name} value={c.grade}
-              change={grade => saveCourse({ ...c, grade, sample: false })}/></td>
+            <td><GradeSelect course creditOnly={c.creditOnly} name={c.name} value={c.grade}
+              change={(grade, creditOnly) => saveCourse({ ...c, grade, creditOnly, sample: false })}/></td>
             <td><StatusSelect name={c.name} mark={c}
               change={expected => saveCourse({ ...c, expected, sample: false })}/></td>
             <td><button className="icon-btn" onClick={() => edit(c)} aria-label={'Edit or delete ' + c.name}><Ellipsis/></button></td>
@@ -179,14 +179,14 @@ function Sources() {
 export function Guide() {
   return <section className="panel prose">
     <h2>Semester results</h2>
-    <p>Enter the final grade for each registered course on SZTE’s five-point scale. A 5 is excellent, 4 good, 3 satisfactory, 2 pass and 1 fail. For a three-grade subject use 5, 3 or 1. Leave signature-only, zero-credit courses ungraded.</p>
+    <p>Enter the final grade for each registered course on SZTE’s five-point scale. A 5 is excellent, 4 good, 3 satisfactory, 2 pass and 1 fail. For a three-grade subject use 5, 3 or 1. For a completed course that awards credits without a numerical grade, select <b>Pass (credits only)</b>. This counts toward completed credits and credit completion. It adds no grade points and leaves GPA, CGPA and the diploma average unchanged.</p>
     <p>Use separate rows when a lecture and a lab have separate grades. For a same-semester retake, replace the original grade. Omit recognised prior-learning credits from the semester calculation.</p>
     <h3>Confirmed and expected grades</h3>
     <p>Switch on “Include expected” to project results using both kinds of grades. Switch it off for confirmed marks alone. Ungraded, excluded and failed courses stay in registered credits and earn no points. Only passed courses earn credits. You can adjust any course by selecting its name.</p>
     <h3>Credit-based averages</h3>
     <ul>
       <li><b>Weighted points</b> are credits multiplied by the grade for each passed course, then added together.</li>
-      <li><b>GPA</b> divides semester points by completed credits. <b>CGPA</b> divides total points by total completed credits across all semesters.</li>
+      <li><b>GPA</b> divides semester points by graded, completed credits. <b>CGPA</b> divides total points by graded, completed credits across all semesters.</li>
       <li><b>Credit index</b> divides semester points by 30. The <b>corrected credit index</b> multiplies that result by completed credits divided by registered credits.</li>
       <li><b>Cumulative corrected index</b> divides total points by (30 × semesters with courses), then multiplies by overall credit completion.</li>
     </ul>

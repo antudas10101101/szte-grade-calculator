@@ -55,16 +55,17 @@ export function IncludeExpected({ value, change }: { value: boolean; change: () 
   </button>
 }
 
-export function GradeSelect({ name, value, change }: {
-  name: string; value: Grade | null; change: (g: Grade | null) => void
+export function GradeSelect({ name, value, change, creditOnly, course }: {
+  name: string; value: Grade | null; course?: boolean; creditOnly?: boolean; change: (g: Grade | null, creditOnly: boolean) => void
 }) {
   return <div className={'grade-select' + (value === 1 ? ' fail' : '')}>
-    <select aria-label={'Grade for ' + name} value={value ?? ''} title={gradeNames[value ?? 0]}
-      onChange={e => change(Number(e.target.value) as Grade || null)}>
+    <select aria-label={'Grade for ' + name} value={creditOnly ? 'pass' : value ?? ''} title={creditOnly ? 'Pass (credits only)' : gradeNames[value ?? 0]}
+      onChange={e => change(Number(e.target.value) as Grade || null, e.target.value === 'pass')}>
       <option value="">Ungraded</option>
+      {course && <option value="pass">Pass (credits only)</option>}
       {marks.map(m => <option key={m} value={m}>{m} · {gradeNames[m]}</option>)}
     </select>
-    <span aria-hidden="true">{value ?? '—'}</span><ChevronDown size={15}/>
+    <span aria-hidden="true">{creditOnly ? 'Pass' : value ?? '—'}</span><ChevronDown size={15}/>
   </div>
 }
 

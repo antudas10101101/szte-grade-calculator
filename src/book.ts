@@ -61,6 +61,7 @@ function validCourse(c: unknown): c is Course {
   return object(c) && label(c.id) && label(c.name) &&
     typeof c.credits === 'number' && c.credits >= 0 && c.credits <= 99 &&
     Number.isInteger(c.credits * 2) && typeof c.freeElective === 'boolean' &&
+    (c.creditOnly === undefined || c.creditOnly === false || (c.creditOnly === true && c.grade === null)) &&
     (c.sample == null || typeof c.sample === 'boolean') && validMark(c)
 }
 function unique(items: { id: string }[]) {

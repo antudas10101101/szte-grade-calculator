@@ -6,6 +6,7 @@ export type Course = Mark & {
   credits: number
   freeElective: boolean
   sample?: boolean
+  creditOnly?: boolean
 }
 export type Semester = {
   id: string
@@ -35,13 +36,20 @@ const counted = (mark: Mark, forecast: boolean) => forecast || !mark.expected ? 
 // SZTE TVSZ §16. Registered credits are independent of whether the result
 // is known. Carry full precision through each calculation, including CGPA.
 export function results(semesters: Semester[], forecast: boolean) {
-  let points = 0, registered = 0, completed = 0, active = 0
+  let gradedCredits = 0, points = 0, registered = 0, completed = 0, active = 0
   let eligiblePoints = 0, eligibleCredits = 0, passed = 0, failed = 0
   for (const semester of semesters) {
     if (semester.courses.length) active++
     for (const course of semester.courses) {
       const { credits } = course
       registered += credits
+      if (course.creditOnly) {
+        if (forecast || !course.expected) {
+          completed += credits
+          passed++
+        }
+        continue
+      }
       const grade = counted(course, forecast)
       if (grade == null) continue
       if (grade === 1) {
@@ -50,6 +58,7 @@ export function results(semesters: Semester[], forecast: boolean) {
       }
       passed++
       completed += credits
+      gradedCredits += credits
       points += grade * credits
       if (!course.freeElective) {
         eligiblePoints += grade * credits
@@ -60,7 +69,7 @@ export function results(semesters: Semester[], forecast: boolean) {
   const index = active ? points / (30 * active) : null
   return {
     registered, completed, points, active, passed, failed,
-    gpa: completed ? points / completed : null,
+    gpa: gradedCredits ? points / gradedCredits : null,
     index,
     corrected: index != null && registered ? index * completed / registered : null,
     completion: registered ? completed / registered : null,
