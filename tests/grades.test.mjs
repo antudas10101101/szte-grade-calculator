@@ -203,3 +203,15 @@ test('credit-only passes earn credits without changing graded averages', () => {
   pass.grade = 3
   assert.equal(validBook(book), false)
 })
+
+test('weighted pass, projection and explicit credit-only override', () => {
+  const pass = course(1, null, { name: 'Career Development', creditOnly: true })
+  const term = { courses: [course(3, 4), pass] }
+  assert.equal(results([term], false).gpa, 4.25)
+  pass.passAsFive = false
+  assert.equal(results([term], false).gpa, 4)
+  pass.passAsFive = true
+  pass.expected = true
+  assert.equal(results([term], false).completed, 3)
+  assert.equal(results([term], true).points, 17)
+})

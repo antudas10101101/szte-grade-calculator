@@ -1,3 +1,4 @@
+import { passAsFive } from './grades'
 import { useState } from 'react'
 import { ArrowRight, BookCopy, BookOpen, Download, FileUp, Trash2 } from 'lucide-react'
 import { download, id, validBook, validSemester } from './book'
@@ -31,8 +32,8 @@ export function CourseForm({ hasSamples, existing, submit, close, choose, remove
       <div className="fields">
         <label className="field">Credits<input type="number" name="credits" required min={0} max={99} step={0.5}
           defaultValue={course.credits}/></label>
-        <div className="field">Grade<GradeSelect course creditOnly={course.creditOnly} name="course" value={course.grade}
-          change={(grade, creditOnly) => setCourse({ ...course, grade, creditOnly })}/></div>
+        <div className="field">Grade<GradeSelect course weightedPass={passAsFive(course)} creditOnly={course.creditOnly} name="course" value={course.grade}
+          change={(grade, creditOnly, passAsFive) => setCourse({ ...course, grade, creditOnly, passAsFive })}/></div>
         <div className="field">Status<StatusSelect name="course" mark={course}
           change={expected => setCourse({ ...course, expected })}/></div>
       </div>

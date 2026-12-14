@@ -1,3 +1,4 @@
+import { passAsFive } from './grades'
 import {
   Award, BookOpen, BookOpenCheck, ChartNoAxesCombined, CheckCheck, ChevronRight,
   CircleCheck, Download, Ellipsis, ExternalLink, GraduationCap, Layers, Medal, Plus, Scale,
@@ -50,8 +51,8 @@ export function SemesterView({ book, semester, toggle, edit, add, choose, saveCo
             <td><button className="credits" aria-label={'Edit credits for ' + c.name} onClick={() => edit(c)}>
               {c.credits}<span className="mobile"> credits</span>
             </button></td>
-            <td><GradeSelect course creditOnly={c.creditOnly} name={c.name} value={c.grade}
-              change={(grade, creditOnly) => saveCourse({ ...c, grade, creditOnly, sample: false })}/></td>
+            <td><GradeSelect course weightedPass={passAsFive(c)} creditOnly={c.creditOnly} name={c.name} value={c.grade}
+              change={(grade, creditOnly, passAsFive) => saveCourse({ ...c, grade, creditOnly, passAsFive, sample: false })}/></td>
             <td><StatusSelect name={c.name} mark={c}
               change={expected => saveCourse({ ...c, expected, sample: false })}/></td>
             <td><button className="icon-btn" onClick={() => edit(c)} aria-label={'Edit or delete ' + c.name}><Ellipsis/></button></td>
@@ -179,7 +180,7 @@ function Sources() {
 export function Guide() {
   return <section className="panel prose">
     <h2>Semester results</h2>
-    <p>Enter the final grade for each registered course on SZTE’s five-point scale. A 5 is excellent, 4 good, 3 satisfactory, 2 pass and 1 fail. For a three-grade subject use 5, 3 or 1. For a completed course that awards credits without a numerical grade, select <b>Pass (credits only)</b>. This counts toward completed credits and credit completion. It adds no grade points and leaves GPA, CGPA and the diploma average unchanged.</p>
+    <p>Enter the final grade for each registered course on SZTE’s five-point scale. A 5 is excellent, 4 good, 3 satisfactory, 2 pass and 1 fail. For a three-grade subject use 5, 3 or 1. Use <b>Pass (counts as 5)</b> when Neptun includes a pass as five points per credit. Older one-credit Career Development passes default to this estimate. You can override it in the grade menu. For a completed course that awards credits without a numerical grade, select <b>Pass (credits only)</b>. This counts toward completed credits and credit completion. It adds no grade points and leaves GPA, CGPA and the diploma average unchanged.</p>
     <p>Use separate rows when a lecture and a lab have separate grades. For a same-semester retake, replace the original grade. Omit recognised prior-learning credits from the semester calculation.</p>
     <h3>Confirmed and expected grades</h3>
     <p>Switch on “Include expected” to project results using both kinds of grades. Switch it off for confirmed marks alone. Ungraded, excluded and failed courses stay in registered credits and earn no points. Only passed courses earn credits. You can adjust any course by selecting its name.</p>
