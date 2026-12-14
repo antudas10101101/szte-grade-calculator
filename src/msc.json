@@ -1,0 +1,180 @@
+{
+  "1": [
+    {
+      "name": "Graph Theory (lecture)",
+      "credits": 3,
+      "code": "MMEN101E"
+    },
+    {
+      "name": "Graph Theory (lab)",
+      "credits": 1,
+      "code": "MMEN101G"
+    },
+    {
+      "name": "Automata and Formal Languages (lecture)",
+      "credits": 3,
+      "code": "IMEN101E"
+    },
+    {
+      "name": "Automata and Formal Languages (lab)",
+      "credits": 1,
+      "code": "IMEN101G"
+    },
+    {
+      "name": "Online Algorithms (lecture)",
+      "credits": 3,
+      "code": "IMEN105E"
+    },
+    {
+      "name": "Online Algorithms (lab)",
+      "credits": 1,
+      "code": "IMEN105G"
+    },
+    {
+      "name": "Application of Linear Programming (lecture)",
+      "credits": 3,
+      "code": "IMEN102E"
+    },
+    {
+      "name": "Application of Linear Programming (lab)",
+      "credits": 1,
+      "code": "IMEN102G"
+    },
+    {
+      "name": "Advanced Programming (lecture)",
+      "credits": 3,
+      "code": "IMEN103E"
+    },
+    {
+      "name": "Advanced Programming (lab)",
+      "credits": 2,
+      "code": "IMEN103G"
+    },
+    {
+      "name": "Advanced Image Processing (lecture)",
+      "credits": 3,
+      "code": "IMEN104E"
+    },
+    {
+      "name": "Advanced Image Processing (lab)",
+      "credits": 1,
+      "code": "IMEN104G"
+    }
+  ],
+  "2": [
+    {
+      "name": "Advanced Approximate and Symbolic Computations (lecture)",
+      "credits": 3,
+      "code": "IMEN108E"
+    },
+    {
+      "name": "Advanced Approximate and Symbolic Computations (lab)",
+      "credits": 1,
+      "code": "IMEN108G"
+    },
+    {
+      "name": "Artificial Neural Networks and their Applications",
+      "credits": 3,
+      "code": "IMEN075E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Analysis (lecture)",
+      "credits": 3,
+      "code": "MMEN102E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Analysis (lab)",
+      "credits": 2,
+      "code": "MMEN102G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Machine Learning (lecture)",
+      "credits": 4,
+      "code": "IMEN106E"
+    },
+    {
+      "name": "Machine Learning (lab)",
+      "credits": 2,
+      "code": "IMEN106G"
+    },
+    {
+      "name": "Advanced Graphical Algorithms (lecture)",
+      "credits": 2,
+      "code": "IMEN107E"
+    },
+    {
+      "name": "Advanced Graphical Algorithms (lab)",
+      "credits": 2,
+      "code": "IMEN107G"
+    },
+    {
+      "name": "Program Systems Development (lecture)",
+      "credits": 3,
+      "code": "IMEN109E"
+    },
+    {
+      "name": "Program Systems Development (lab)",
+      "credits": 2,
+      "code": "IMEN109G"
+    }
+  ],
+  "3": [
+    {
+      "name": "Mathematical Foundations of Logic and Functional Programming (lecture)",
+      "credits": 3,
+      "code": "IMEN111E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Data Mining (lecture)",
+      "credits": 3,
+      "code": "IMEN210E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Data Mining (lab)",
+      "credits": 2,
+      "code": "IMEN210G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Thesis Work I",
+      "credits": 10,
+      "code": "IMEN501"
+    }
+  ],
+  "4": [
+    {
+      "name": "Game Theory (lecture)",
+      "credits": 3,
+      "code": "IMEN221E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Game Theory (lab)",
+      "credits": 1,
+      "code": "IMEN221G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Nonlinear Programming (lecture)",
+      "credits": 3,
+      "code": "IMEN223E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Nonlinear Programming (lab)",
+      "credits": 1,
+      "code": "IMEN223G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Thesis Work II",
+      "credits": 20,
+      "code": "IMEN551G"
+    }
+  ]
+}

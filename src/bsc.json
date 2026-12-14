@@ -1,0 +1,280 @@
+{
+  "1": [
+    {
+      "name": "Mathematics for Computer Scientists I (lecture)",
+      "credits": 2
+    },
+    {
+      "name": "Mathematics for Computer Scientists I (lab)",
+      "credits": 3
+    },
+    {
+      "name": "Mathematics Practicum",
+      "credits": 2
+    },
+    {
+      "name": "Optimization Methods (lecture)",
+      "credits": 1,
+      "code": "IE1003EA"
+    },
+    {
+      "name": "Optimization Methods (lab)",
+      "credits": 3,
+      "code": "IE1003GA"
+    },
+    {
+      "name": "Optimization Methods Practice",
+      "credits": 2,
+      "code": "IE1003SA"
+    },
+    {
+      "name": "Foundations of Programming (lecture)",
+      "credits": 2,
+      "code": "IE1001EA"
+    },
+    {
+      "name": "Foundations of Programming (lab)",
+      "credits": 3,
+      "code": "IE1001LA"
+    },
+    {
+      "name": "Foundation of Programming Supplementary Lab",
+      "credits": 2,
+      "code": "IE1001SA"
+    },
+    {
+      "name": "Computer Networks (lecture)",
+      "credits": 2,
+      "code": "IE1013EA"
+    },
+    {
+      "name": "Introduction to Computer Technology",
+      "credits": 2,
+      "code": "IE1004LA"
+    },
+    {
+      "name": "Foundations of Web Development (lecture)",
+      "credits": 1,
+      "code": "IE1014EA"
+    },
+    {
+      "name": "Foundations of Web Development (lab)",
+      "credits": 2,
+      "code": "IE1014LA"
+    },
+    {
+      "name": "Personal and Social Skills (lecture)",
+      "credits": 2,
+      "code": "IE1005EA"
+    }
+  ],
+  "2": [
+    {
+      "name": "Mathematics for Computer Scientists II (lecture)",
+      "credits": 2
+    },
+    {
+      "name": "Mathematics for Computer Scientists II (lab)",
+      "credits": 3
+    },
+    {
+      "name": "Data Analytics",
+      "credits": 3,
+      "code": "IE1037LA"
+    },
+    {
+      "name": "Numerical Methods (lecture)",
+      "credits": 1,
+      "code": "IE1015EA"
+    },
+    {
+      "name": "Numerical Methods (lab)",
+      "credits": 2,
+      "code": "IE1015GA"
+    },
+    {
+      "name": "Algorithms and Data Structures (lecture)",
+      "credits": 2,
+      "code": "IE1031EA"
+    },
+    {
+      "name": "Algorithms and Data Structures (lab)",
+      "credits": 4,
+      "code": "IE1031LA"
+    },
+    {
+      "name": "Object-Oriented Programming (lecture)",
+      "credits": 2,
+      "code": "IE1002EA"
+    },
+    {
+      "name": "Object-Oriented Programming (lab)",
+      "credits": 3,
+      "code": "IE1002LA"
+    },
+    {
+      "name": "Software Development Processes (lecture)",
+      "credits": 2,
+      "code": "IE1017EA"
+    },
+    {
+      "name": "Software Development Processes (lab)",
+      "credits": 2,
+      "code": "IE1017LA"
+    },
+    {
+      "name": "Databases (lecture)",
+      "credits": 2,
+      "code": "IE1041EA"
+    },
+    {
+      "name": "Databases (lab)",
+      "credits": 2,
+      "code": "IE1041LA"
+    }
+  ],
+  "3": [
+    {
+      "name": "Advanced Numerical Methods (lecture)",
+      "credits": 1,
+      "code": "IE1039EA"
+    },
+    {
+      "name": "Advanced Numerical Methods (lab)",
+      "credits": 3,
+      "code": "IE1039GA"
+    },
+    {
+      "name": "Artificial Intelligence (lecture)",
+      "credits": 2,
+      "code": "IE1068EA"
+    },
+    {
+      "name": "Artificial Intelligence (lab)",
+      "credits": 3,
+      "code": "IE1068LA"
+    },
+    {
+      "name": "Computer Architectures (lecture)",
+      "credits": 2,
+      "code": "IE0007EA"
+    },
+    {
+      "name": "IT Security (lecture)",
+      "credits": 2,
+      "code": "IE1034EA"
+    },
+    {
+      "name": "Native Programming (lecture)",
+      "credits": 2,
+      "code": "IE1040EA"
+    },
+    {
+      "name": "Native Programming (lab)",
+      "credits": 2,
+      "code": "IE1040LA"
+    },
+    {
+      "name": "Software Testing (lecture)",
+      "credits": 2,
+      "code": "IE1091EA"
+    },
+    {
+      "name": "Software Testing (lab)",
+      "credits": 2,
+      "code": "IE1091LA"
+    },
+    {
+      "name": "Project Work I",
+      "credits": 3,
+      "code": "IE1081LA"
+    },
+    {
+      "name": "Digital Image Processing (lecture)",
+      "credits": 2,
+      "code": "IE1163EA"
+    },
+    {
+      "name": "Digital Image Processing (lab)",
+      "credits": 2,
+      "code": "IE1163LA"
+    }
+  ],
+  "4": [
+    {
+      "name": "Mathematics for Computer Scientists III (lecture)",
+      "credits": 2
+    },
+    {
+      "name": "Mathematics for Computer Scientists III (lab)",
+      "credits": 1
+    },
+    {
+      "name": "Mathematics for Computer Scientists IV (lecture)",
+      "credits": 2,
+      "prescribedElective": true
+    },
+    {
+      "name": "Mathematics for Computer Scientists IV (lab)",
+      "credits": 3,
+      "prescribedElective": true
+    },
+    {
+      "name": "Operating Systems (lecture)",
+      "credits": 2,
+      "code": "IE1036EA"
+    },
+    {
+      "name": "Software Architectures (lecture)",
+      "credits": 2,
+      "code": "IE1070EA"
+    },
+    {
+      "name": "Software Architectures (lab)",
+      "credits": 2,
+      "code": "IE1070LA"
+    },
+    {
+      "name": "Project Work II",
+      "credits": 5,
+      "code": "IE1082LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Shell Programming",
+      "credits": 2,
+      "code": "IE1036LA",
+      "prescribedElective": true
+    }
+  ],
+  "5": [
+    {
+      "name": "Theory of Computation (lecture)",
+      "credits": 2,
+      "code": "IE1018EA"
+    },
+    {
+      "name": "Theory of Computation (lab)",
+      "credits": 3,
+      "code": "IE1018LA"
+    },
+    {
+      "name": "Thesis Work I",
+      "credits": 10,
+      "code": "IE2101DA"
+    }
+  ],
+  "6": [
+    {
+      "name": "Thesis Work II",
+      "credits": 10,
+      "code": "IE2103DA"
+    },
+    {
+      "name": "Professional Practice",
+      "credits": 0,
+      "code": "IE1110DA",
+      "signature": true
+    }
+  ]
+}

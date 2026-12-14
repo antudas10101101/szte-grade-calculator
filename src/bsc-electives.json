@@ -1,0 +1,238 @@
+{
+  "autumn": [
+    {
+      "name": "Economic Informatics (lecture)",
+      "credits": 1,
+      "code": "IE1033EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Economic Informatics (lab)",
+      "credits": 3,
+      "code": "IE1033GA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Programming Paradigms (lecture)",
+      "credits": 2,
+      "code": "IE1043EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Programming Paradigms (lab)",
+      "credits": 2,
+      "code": "IE1043LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "DevOps (lecture)",
+      "credits": 2,
+      "code": "IE1055EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "DevOps (lab)",
+      "credits": 2,
+      "code": "IE1055LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Web Programming (lecture)",
+      "credits": 2,
+      "code": "IE1056EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Web Programming (lab)",
+      "credits": 2,
+      "code": "IE1056LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Backend Programming (lecture)",
+      "credits": 2,
+      "code": "IE1057EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Backend Programming (lab)",
+      "credits": 2,
+      "code": "IE1057LA",
+      "prescribedElective": true
+    }
+  ],
+  "spring": [
+    {
+      "name": "Non Classical Models of Computation (lecture)",
+      "credits": 3,
+      "code": "IE1133EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Computer Graphics (lecture)",
+      "credits": 2,
+      "code": "IE1069EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Computer Graphics (lab)",
+      "credits": 2,
+      "code": "IE1069LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Script Programming (lecture)",
+      "credits": 2,
+      "code": "IE1047EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Script Programming (lab)",
+      "credits": 2,
+      "code": "IE1047LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Assembly Programming (lecture)",
+      "credits": 2,
+      "code": "IE1049EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Assembly Programming (lab)",
+      "credits": 2,
+      "code": "IE1049LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Managed Programming (lecture)",
+      "credits": 2,
+      "code": "IE1051EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Managed Programming (lab)",
+      "credits": 2,
+      "code": "IE1051LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Automotive Testing (lecture)",
+      "credits": 2,
+      "code": "IE1130EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Automotive Testing (lab)",
+      "credits": 2,
+      "code": "IE1130LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Development of AI Systems (lecture)",
+      "credits": 2,
+      "code": "IE1045EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Development of AI Systems (lab)",
+      "credits": 2,
+      "code": "IE1045LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Test Automation (lecture)",
+      "credits": 2,
+      "code": "IE1059EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Test Automation (lab)",
+      "credits": 2,
+      "code": "IE1059LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "AI Testing (lecture)",
+      "credits": 2,
+      "code": "IE1060EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "AI Testing (lab)",
+      "credits": 2,
+      "code": "IE1060LA",
+      "prescribedElective": true
+    }
+  ],
+  "any": [
+    {
+      "name": "Discrete Mathematics 2 (lecture)",
+      "credits": 2,
+      "prescribedElective": true
+    },
+    {
+      "name": "Discrete Mathematics 2 (lab)",
+      "credits": 3,
+      "prescribedElective": true
+    },
+    {
+      "name": "Discrete Mathematics 3 (lecture)",
+      "credits": 2,
+      "prescribedElective": true
+    },
+    {
+      "name": "Discrete Mathematics 3 (lab)",
+      "credits": 3,
+      "prescribedElective": true
+    },
+    {
+      "name": "Logic and its Applications in Informatics (lecture)",
+      "credits": 2,
+      "code": "IE1132EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Logic and its Applications in Informatics (lab)",
+      "credits": 2,
+      "code": "IE1132LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Validated Mathematical Knowledge",
+      "credits": 4,
+      "code": "IE1020GA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Validated Artificial Intelligence Knowledge",
+      "credits": 4,
+      "code": "IE1034LA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Medical Image Analysis (lecture)",
+      "credits": 3,
+      "code": "IE1149EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Image Processing Software Tools (lecture)",
+      "credits": 3,
+      "code": "IE1145EA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Validated Informatics Knowledge",
+      "credits": 4,
+      "code": "IE1021GA",
+      "prescribedElective": true
+    },
+    {
+      "name": "Validated Image Processing Knowledge",
+      "credits": 2,
+      "code": "IE1150LA",
+      "prescribedElective": true
+    }
+  ]
+}

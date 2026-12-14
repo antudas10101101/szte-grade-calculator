@@ -1,0 +1,104 @@
+{
+  "autumn": [
+    {
+      "name": "Embedded Systems (lecture)",
+      "credits": 3,
+      "code": "IMEN241E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Embedded Systems (lab)",
+      "credits": 2,
+      "code": "IMEN241G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Legal, Ethical and Informatics Issues of Personal Data Protection",
+      "credits": 3,
+      "code": "IMEN703",
+      "prescribedElective": true
+    },
+    {
+      "name": "Network Science (lecture)",
+      "credits": 3,
+      "code": "IMEN901E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Computer Vision (lecture)",
+      "credits": 2,
+      "code": "IMEN298E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Computer Vision (lab)",
+      "credits": 2,
+      "code": "IMEN298G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Distributed Application Development (lecture)",
+      "credits": 3,
+      "code": "IMEN269E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Distributed Application Development (lab)",
+      "credits": 2,
+      "code": "IMEN269G",
+      "prescribedElective": true
+    }
+  ],
+  "spring": [
+    {
+      "name": "Tree Automata (lecture)",
+      "credits": 3,
+      "code": "IMEN704E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Tree Automata (lab)",
+      "credits": 1,
+      "code": "IMEN704G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Image Registration (lecture)",
+      "credits": 2,
+      "code": "IMEN293E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Image Registration (lab)",
+      "credits": 2,
+      "code": "IMEN293G",
+      "prescribedElective": true
+    },
+    {
+      "name": "Software Development (lecture)",
+      "credits": 3,
+      "code": "IMEN249E",
+      "prescribedElective": true
+    },
+    {
+      "name": "Software Development (lab)",
+      "credits": 2,
+      "code": "IMEN249G",
+      "prescribedElective": true
+    }
+  ],
+  "any": [
+    {
+      "name": "Parallel Programming (lecture)",
+      "credits": 3,
+      "code": "IMEN702e",
+      "prescribedElective": true
+    },
+    {
+      "name": "Parallel Programming (lab)",
+      "credits": 2,
+      "code": "IMEN702g",
+      "prescribedElective": true
+    }
+  ]
+}
